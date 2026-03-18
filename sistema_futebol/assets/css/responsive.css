@@ -1,0 +1,132 @@
+/* ============================================================
+   Sistema de Gestão de Futebol — Responsividade
+   ============================================================ */
+
+/* ── Tablet (≤ 1024px) ────────────────────────────────────── */
+@media (max-width: 1024px) {
+    .topo-nav a {
+        padding: .4rem .65rem;
+        font-size: .82rem;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    }
+}
+
+/* ── Tablet pequeno / Mobile grande (≤ 768px) ─────────────── */
+@media (max-width: 768px) {
+    .topo-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: .75rem 1rem;
+        gap: .5rem;
+    }
+
+    .topo-nav {
+        width: 100%;
+        gap: .2rem;
+    }
+
+    .topo-nav a {
+        font-size: .78rem;
+        padding: .35rem .55rem;
+    }
+
+    .conteudo {
+        padding: 1.25rem 1rem;
+    }
+
+    .page-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: .75rem;
+    }
+
+    .page-header h1 {
+        font-size: 1.35rem;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-card {
+        padding: 1.25rem;
+    }
+
+    .tabela thead th,
+    .tabela tbody td {
+        padding: .6rem .75rem;
+        font-size: .82rem;
+    }
+
+    .btn {
+        padding: .45rem .9rem;
+        font-size: .82rem;
+    }
+
+    .btn-sm {
+        padding: .25rem .6rem;
+        font-size: .75rem;
+    }
+
+    .form-acoes {
+        flex-wrap: wrap;
+    }
+}
+
+/* ── Mobile (≤ 480px) ─────────────────────────────────────── */
+@media (max-width: 480px) {
+    .topo-logo .topo-nome {
+        font-size: 1rem;
+    }
+
+    .dashboard-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: .75rem;
+    }
+
+    .card-dashboard {
+        padding: 1rem;
+        flex-direction: column;
+        text-align: center;
+        gap: .5rem;
+    }
+
+    .card-numero {
+        font-size: 1.5rem;
+    }
+
+    .tabela .acoes {
+        flex-direction: column;
+        gap: .3rem;
+    }
+
+    .foto-tabela {
+        width: 36px;
+        height: 36px;
+    }
+
+    .page-header h1 {
+        font-size: 1.2rem;
+    }
+
+    .alert {
+        font-size: .85rem;
+    }
+}
+
+/* ── Print ────────────────────────────────────────────────── */
+@media print {
+    .topo, .rodape, .acoes, .btn, .form-acoes { display: none !important; }
+    .conteudo { padding: 0; }
+    .table-wrapper { box-shadow: none; border: 1px solid #ccc; }
+    .tabela thead { background: #333 !important; -webkit-print-color-adjust: exact; }
+}
